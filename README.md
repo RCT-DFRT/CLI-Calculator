@@ -28,11 +28,11 @@ CentOS 7，stream 8,9
 
 openSUSE leap 15+
 
-**3.如何使用**
+**3.大小：**
 
-下载CLI-Calculator.zip/.rar后。解压（解压后大小约12MB），运行calculator.exe
+解压后的CLI_Calculator.zip/.rar：约12.0MB
 
-下载Source Code.zip/.tar.gz后，打开hj.py
+Source Code.zip/.tar.gz中的hj.py：约7KB
 
 **4.免责声明**
 
